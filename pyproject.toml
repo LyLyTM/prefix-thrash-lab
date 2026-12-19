@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prefix-thrash-lab"
+version = "0.1.0"
+description = "Toy discrete-event simulation of prefix-cache thrashing and admission control in LLM agent serving (arXiv:2612.29390)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["prefix_thrash_lab"]
